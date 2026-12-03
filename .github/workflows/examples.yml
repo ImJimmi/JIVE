@@ -186,7 +186,7 @@ jobs:
 
       - name: Setup uv
         if: matrix.run-e2e-tests
-        uses: astral-sh/setup-uv@v10.4.0
+        uses: astral-sh/setup-uv@v10.4.2
 
       - name: Resolve Python path
         id: python
